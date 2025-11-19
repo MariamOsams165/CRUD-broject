@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+   
+     <!-- link bootstrap -->
+      <link rel="stylesheet" href="./css/bootstrap.min.css">
+      <!-- fontawsem -->
+       <link rel="stylesheet" href="./css/all.min.css">
+        <!-- link css -->
+     <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+     <div class=" head  d-inline-block  ">
+      <h2 class="">online store</h2>
+      <div class="line"></div>
+     </div>
+<div class=" w-75 mx-auto py-5">
+<div class="form-floating mb-3">
+  <input oninput="validateInput(productInputRegex.prodectName, this)" type="text" class="  form-control border-0 border-bottom rounded-0" id="prodectName" placeholder="name@example.com">
+  <p class="fs-8 text-danger mt-2 d-none"> Product Name Must Start With Capital Letter Followed by least tow char</p>
+  <label for="prodectName">prodectName</label>
+</div>
+
+<div class="form-floating mb-3">
+  <input oninput="validateInput(productInputRegex.productPrice, this)" type="number" class="form-control border-0 border-bottom rounded-0" id="prodectPrice" placeholder="name@example.com">
+  <p class="fs-8 text-danger mt-2 d-none">Product Price must be greater than zero</p>
+  <label for="prodectPrice">prodectPrice</label>
+</div>
+
+<div class="form-floating  ">
+  <select class="form-select border-0 border-bottom rounded-0" id="prodectCategory" aria-label="Floating label select example">
+    <option selected disabled hidden id="productOption"> choese prodect Category</option>
+    <option >mobile phone</option>
+    <option >laptop</option>
+    <option >printer</option>
+     <option >TV</option> 
+     <option >HeadPhone</option>
+       <option >Camera</option>
+        <option >speaker</option>
+  </select>
+  <label for="prodectCategory " class="">prodect Category</label>
+</div>
+
+<div class="form-floating mb-3 mt-2">
+  <textarea oninput="validateInput(productInputRegex.productDescribtion, this)" class="form-control border-0 border-bottom rounded-0" id="prodectDescribtion" placeholder="name@example.com"></textarea>
+  <p class="fs-8 text-danger mt-2 d-none">Product Description must be at least 4 characters</p>
+  <label for="prodectDescribtion">prodect Describtion</label>
+</div>
+
+<div class="form-floating mb-3">
+  <input type="file" class="form-control border-0 border-bottom rounded-0" id="prodectImage" placeholder="name@example.com">
+  <p class="fs-8 text-danger mt-2 d-none"> Pleace choose product image</p>
+  <label for="prodectImage">prodect Image</label>
+</div>
+<button id="buttonAddProduct" onclick="addProduct()" class="btn btn-info text-white d-block">Add product</button>
+<button id="buttonUpdateProduct" onclick="updateProduct()" class="btn btn-danger d-none">Update product</button>
+</div>
+
+
+
+<div class="container">
+
+  <input type="search" oninput="searchProduct(this.value)" class="form-control my-5" placeholder="search">
+    <div id="containeElment" class="row g-5 ">
+        <!-- <div class="row-cols-md-5">
+           <div class="inner border shadow-sm p-3">
+           <div class="image mb-3">
+             <img class="w-100 h-100 object-fit-contain" src="./images/Apple iPhone 14.jpg"/>
+           </div>
+            <h3 class="fs-4">iphone</h3>
+            <p class="text-secondary">very good</p>
+            <p> <span class="fw-semibold">category:</span> mobile phone</p>
+            <div class="d-flex justify-content-between">
+                <p>9000 EGP</p>
+                <div>
+                    <i class="fa-solid fa-trash-can  text-danger"></i>
+                    <i class="fa-solid fa-pen-to-square text-success"></i>
+                </div>
+            </div>
+           </div>
+        </div> -->
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- bootstrap -->
+     <script src="./js/bootstrap.bundle.min.js"></script>
+     <!-- link js -->
+      <script src="./js/index.js"></script>
+</body>
+</html>

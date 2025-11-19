@@ -1,0 +1,61 @@
+
+
+
+body .head{
+    padding: 5px;
+  position: relative;
+  left: 600px;
+}
+body .head h1{
+    text-align: center;
+    
+}
+body .head h2::first-letter{
+    font-size:70px;
+    color: rgb(0, 191, 255);
+}
+body .head .line::before{
+content: "........................................................................";
+color: rgb(0, 191, 255);
+}
+
+
+
+
+
+.form-control:focus{
+    box-shadow: none ;
+    border-color: darkcyan !important;
+}
+
+.form-select:focus{
+       box-shadow: none ;
+    border-color: darkcyan !important;
+}
+
+.fa-trash-can:hover {
+    animation: fa-shake 2s 1 linear ;
+}
+.image{
+    height: 140px;
+    overflow: hidden;
+}
+
+.form-control.is-invalid:focus{
+
+    box-shadow: none;
+    border-color: red !important;
+}
+.form-control.is-valid:focus{
+ box-shadow: none;
+    border-color: rgb(25, 155, 25) !important;
+border-width: 2px !important;
+}
+
+
+/* category */
+.category{
+    width: 220px;
+    padding: 6px 10px;
+    border-radius: 10px;
+}
